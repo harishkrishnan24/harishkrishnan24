@@ -120,18 +120,6 @@ roles:
 
 <br/>
 
-## 📊 Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=harishkrishnan24&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
-</div>
-
-<br/>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/harishkrishnan24/harishkrishnan24/main/github-snake-dark.svg" alt="Snake Animation" width="100%"/>
-</p>
-
 ---
 
 <div align="center">
